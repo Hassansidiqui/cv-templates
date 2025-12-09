@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Siddiqui - Professional CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .cv-container {
+            width: 100%;
+            max-width: 1200px;
+            height: 100vh;
+            background: white;
+            border: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2em;
+            font-weight: 700;
+        }
+        .header .title {
+            margin: 5px 0;
+            font-size: 1em;
+            font-weight: 500;
+        }
+        .header .contact {
+            margin-top: 5px;
+            font-size: 0.8em;
+        }
+        .header .socials {
+            margin-top: 5px;
+            font-size: 0.8em;
+        }
+        .content {
+            flex: 1;
+            display: flex;
+            padding: 10px;
+            gap: 10px;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+        .left, .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+        .section {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 8px;
+            flex-shrink: 0;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        .section h2 {
+            color: #2c3e50;
+            margin: 0 0 5px 0;
+            font-size: 1em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .section li {
+            margin-bottom: 4px;
+            font-size: 0.75em;
+            line-height: 1.3;
+        }
+        .section li strong {
+            color: #2c3e50;
+        }
+        .pitch {
+            font-style: italic;
+            text-align: center;
+            color: #666;
+            margin: 5px 0;
+            font-size: 0.8em;
+        }
+        @media print {
+            body {
+                height: auto;
+                overflow: visible;
+            }
+            .cv-container {
+                height: auto;
+                max-width: none;
+                width: 100%;
+            }
+            .content, .left, .right {
+                overflow: visible;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header">
+            <h1>Hassan Siddiqui</h1>
+            <div class="title">Web Developer | React & Tailwind Developer</div>
+            <div class="contact">
+                hassansiddiquis486@gmail.com | 03142761583 | h73/5, Karachi, Pakistan
+            </div>
+            <div class="socials">
+                Facebook: https://www.facebook.com/hassansiddiqui.siddiqui.90<br>
+                GitHub: https://github.com/Hassansidiqui<br>
+                Instagram: https://www.instagram.com/visionaryhassan_/<br>
+                Portfolio: https://hassansidiqui.github.io/developer-portfolio/
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="left">
+                <div class="section">
+                    <p class="pitch">Passionate web developer with expertise in React and TailwindCSS, blending technical skills with culinary creativity to deliver innovative solutions and delightful experiences.</p>
+                </div>
+
+                <div class="section">
+                    <h2>Technical & Culinary Skills</h2>
+                    <ul>
+                        <li><strong>Languages:</strong> JavaScript, HTML, CSS, Python.</li>
+                        <li><strong>Frameworks & Libraries:</strong> React.js, Node.js, TailwindCSS.</li>
+                        <li><strong>Databases:</strong> MYSQL, pgadmin4.</li>
+                        <li><strong>Version Control:</strong> Git & GitHub.</li>
+                        <li><strong>Concepts:</strong> RESTful APIs, JWT Authentication, Responsive Web Design.</li>
+                        <li><strong>Deployment:</strong> Azurite local server, Online hosting & CI/CD integration.</li>
+                        <li><strong>Food Preparation & Presentation:</strong> Continental, Chinese & Pakistani Cuisine.</li>
+                        <li><strong>Menu Planning & Recipe Development, Kitchen Hygiene & Safety, Inventory & Stock Management, Teamwork & Coordination, Time Management & Multitasking, Customer Service & Guest Satisfaction.</strong></li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Languages</h2>
+                    <ul>
+                        <li>English – Intermediate (60/100)</li>
+                        <li>Urdu - Native (100/100)</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Interests</h2>
+                    <ul>
+                        <li>Web Development & UI Design, Coding and Exploring New Technology</li>
+                        <li>Cooking and Food</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Education</h2>
+                    <ul>
+                        <li><strong>Study Program:</strong> Currently pursuing a Bachelor's degree in Computer Science. 01/2024 - Present, Karachi, Pakistan, From BBSUL.</li>
+                        <li><strong>Intermediate:</strong> Girls and Boys Govt College, 2023, 77%, Courses: Pre-Engineering.</li>
+                        <li><strong>Matriculation:</strong> Nasra Public School, 2021, 80%, Courses: Computer Science.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Achievements</h2>
+                    <ul>
+                        <li><strong>Academic Achievements:</strong> 09/2024 - 10/2025, Scored above 75% in 2nd year Software Development Intern.</li>
+                        <li><strong>Technical Achievements:</strong> 09/2024 - 10/2025, Completed 13-month internship as.</li>
+                        <li><strong>Other Achievements:</strong> Created personal portfolio website hosted on GitHub, Worked as Chef Assistant in high-pressure restaurant for 6 months.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="right">
+                <div class="section">
+                    <h2>Work Experience</h2>
+                    <ul>
+                        <li><strong>Software Development Intern, Geekabyte-AU, 09/2024 - 11/2025, Karachi, Pakistan</strong><br>
+                            Developed a responsive web application using React.js and TailwindCSS, improving user engagement by 50%.<br>
+                            <strong>Achievements/Tasks:</strong><br>
+                            - Collaborated with a team of 3 to implement a RESTful API using Node.js and Express, ensuring seamless data flow between the frontend and backend.<br>
+                            - Optimized database queries in pgadmin 4, reducing query response time by 35%.<br>
+                            - Integrated JWT-based authentication, securing user access for 1000+ accounts.<br>
+                            - Worked on both <b>offline (local)</b> and <b>online environments</b>, configuring and deploying servers using <b>Azurite</b> for hosting and testing.<br>
+                            +61 484 256 862 - Waqas Siddiqui</li>
+                        <li><strong>Chef Assistant, Marriott Hotel, 2024 - 12/2024, Karachi, Pakistan</strong><br>
+                            <strong>Achievements/Tasks:</strong><br>
+                            - Prepared and cooked a variety of dishes ensuring high quality, taste, and presentation standards.<br>
+                            - Assisted in menu planning and maintained consistency in food portions and plating.<br>
+                            - Managed kitchen operations, including inventory control, cleanliness, and food safety compliance.<br>
+                            - Worked efficiently under pressure during peak hours while maintaining excellent service quality.<br>
+                            - Collaborated with kitchen staff and waiters to ensure smooth food service and timely delivery.<br>
+                            - Trained junior staff on cooking techniques, hygiene, and proper ingredient handling.<br>
+                            - Adapted recipes based on guest preferences and dietary requirements.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Organizations</h2>
+                    <ul>
+                        <li>Geekabyte-AU - For Programming</li>
+                        <li>Marriott Hotel - Trainee</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>Personal Projects</h2>
+                    <ul>
+                        <li><strong>Developer Portfolio (Next.js & TailwindCSS)</strong><br>
+                            - Built a responsive and dynamic personal portfolio website using <b>Next.js</b> and <b>TailwindCSS</b>.<br>
+                            - Implemented reusable React components for clean and maintainable code.<br>
+                            - Deployed on <b>Vercel</b>, Showcased skills, experience, and projects with a modern UI and dark/light mode support.<br>
+                            - Ensuring fast performance and scalability.</li>
+                        <li><strong>Portfolio Website (HTML, CSS)</strong><br>
+                            - Created a fully responsive personal portfolio using <b>HTML, CSS</b>.<br>
+                            - Focused on clean layout, animations, and accessibility for all screen sizes.<br>
+                            - Optimized design and assets for faster loading speed.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
